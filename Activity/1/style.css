@@ -1,0 +1,22 @@
+.container {
+    width: auto;
+    height: 100vh;
+    background-color: rgb(68, 140, 164);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+
+}    
+
+.card {
+    background-color: rgb(33, 27, 225);
+    color: white;
+    width: 200px;
+    height: 200px;
+    padding: 30px;
+    justify-content: space-between;
+    margin: auto;
+    border: 1px solid lightgray;
+    border-radius: 8px;
+}

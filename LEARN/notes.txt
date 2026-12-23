@@ -1,0 +1,2 @@
+var username = document.getElementbyId("username")
+var password = document.getElementbyId("password")
